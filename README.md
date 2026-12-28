@@ -1,17 +1,12 @@
 <div align="center">
 
+  <h2>Hi, I'm Arush Awasthi 👋</h2>
+
   <h3>Computer Science Student | Developer | Builder</h3>
 
   <p>
     Building projects, exploring technologies, and turning ideas into practical software.
   </p>
-
-  <a href="https://github.com/ArushAwas">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/arush-awasthi-65659a433/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
 
 </div>
 
@@ -19,13 +14,12 @@
 
 ## About Me
 
-I'm a Computer Science Engineering student at Bennett University, interested in software development, technology, and building useful products.
+I'm a Computer Science Engineering student at Bennett University who enjoys learning by building things.
 
-- Currently building **Nutes Kartel**
-- Learning programming and web development.
-- Exploring software development and product building.
-- Interested in collaborating on meaningful projects.
-
+- Currently working on Nutes Kartel.
+- Exploring web development and programming.
+- Learning new technologies through hands-on projects.
+- Interested in building useful products and solving real-world problems.
 ---
 
 ## Technologies & Tools
@@ -38,35 +32,33 @@ I'm a Computer Science Engineering student at Bennett University, interested in 
 
 ---
 
+
 ## Featured Project
 
-### Nutes Kartel
+### [Nutes Kartel](https://github.com/thecarrabianlad/nutesKartel)
 
-An interactive study platform designed to make academic learning more accessible and engaging for university students.
+An interactive learning platform built to make studying more engaging for university students.
 
-- Subject-wise learning resources.
+- Topic-wise study notes and learning resources.
 - Interactive flashcards and quizzes.
-- Topic-based learning experience.
-- Built using JavaScript and Supabase.
+- Gamified learning experience.
+- Built with HTML, CSS, JavaScript and Supabase.
 
-[Explore Nutes Kartel →](https://github.com/thecarrabianlad/nutesKartel)
-
+[View Repository →](https://github.com/thecarrabianlad/nutesKartel)
 ---
+
 
 ## Connect With Me
 
-<div align="center">
-
-<a href="https://github.com/ArushAwas">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/in/arush-awasthi-65659a433/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
+<div align="left">
+  <a href="https://github.com/ArushAwas">
+    <img src="https://skillicons.dev/icons?i=github" width="35" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/arush-awasthi-65659a433/">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="35" />
+  </a>
 </div>
-
 ---
 
 <div align="center">
@@ -74,3 +66,8 @@ An interactive study platform designed to make academic learning more accessible
 *Always learning. Always building.*
 
 </div>
+
+*Always learning. Always building.*
+
+</div>
+
