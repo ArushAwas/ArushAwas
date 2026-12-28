@@ -1,11 +1,17 @@
-
 <div align="center">
 
-# Arush Awasthi
+  <h3>Computer Science Student | Developer | Builder</h3>
 
-**Computer Science Engineering Student | Developer**
+  <p>
+    Building projects, exploring technologies, and turning ideas into practical software.
+  </p>
 
-Building projects, exploring technologies, and turning ideas into reality.
+  <a href="https://github.com/ArushAwas">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/arush-awasthi-65659a433/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 
 </div>
 
@@ -13,32 +19,58 @@ Building projects, exploring technologies, and turning ideas into reality.
 
 ## About Me
 
-I'm a Computer Science Engineering student at Bennett University with an interest in software development and technology.
+I'm a Computer Science Engineering student at Bennett University, interested in software development, technology, and building useful products.
 
-- Currently working on **Nutes Kartel**
+- Currently building **Nutes Kartel**
 - Learning programming and web development.
-- Interested in building useful software products.
+- Exploring software development and product building.
+- Interested in collaborating on meaningful projects.
 
-## Technologies
+---
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode" />
-</p>
+## Technologies & Tools
 
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode,supabase" />
+
+</div>
+
+---
 
 ## Featured Project
 
-<div align="left">
+### Nutes Kartel
 
-### 🎓 Nutes Kartel
+An interactive study platform designed to make academic learning more accessible and engaging for university students.
 
-A study platform built to make academic learning more accessible and interactive for Bennett University students.
+- Subject-wise learning resources.
+- Interactive flashcards and quizzes.
+- Topic-based learning experience.
+- Built using JavaScript and Supabase.
 
-- Structured notes across multiple subjects.
-- Flashcards and topic-wise quizzes.
-- Interactive learning experience.
-- Built with JavaScript and Supabase.
+[Explore Nutes Kartel →](https://github.com/thecarrabianlad/nutesKartel)
 
-**[Explore Nutes Kartel →](https://github.com/thecarrabianlad/nutesKartel)**
+---
+
+## Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/ArushAwas">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/arush-awasthi-65659a433/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+*Always learning. Always building.*
 
 </div>
