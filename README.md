@@ -25,19 +25,20 @@ I'm a Computer Science Engineering student at Bennett University with an interes
   <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode" />
 </p>
 
+
 ## Featured Project
 
-### Nutes Kartel
+<div align="left">
 
-An interactive study platform designed to make learning more engaging for university students.
+### 🎓 Nutes Kartel
 
-[View Project](https://github.com/thecarrabianlad/nutesKartel)
+A study platform built to make academic learning more accessible and interactive for Bennett University students.
 
-**Computer Science Student | Software Developer | Builder**
----
+- Structured notes across multiple subjects.
+- Flashcards and topic-wise quizzes.
+- Interactive learning experience.
+- Built with JavaScript and Supabase.
 
-<div align="center">
-
-*Always learning. Always building.*
+**[Explore Nutes Kartel →](https://github.com/thecarrabianlad/nutesKartel)**
 
 </div>
